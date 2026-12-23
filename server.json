@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getcryptosimplified/crypto-simplified",
+  "description": "Universal crypto search, pre-buy meme forensics, OI/perps/options, meme radar, chain mechanics, and wallet investigation.",
+  "version": "2.2.0",
+  "websiteUrl": "https://getcryptosimplified.com/mcp",
+  "repository": {
+    "url": "https://github.com/cybersimplified/cryptosimplified",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getcryptosimplified.com/mcp"
+    }
+  ]
+}
