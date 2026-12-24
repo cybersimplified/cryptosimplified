@@ -71,6 +71,7 @@ Discovery and documentation:
 - Agent prompt templates: [`examples/prompts.md`](examples/prompts.md)
 - Read-only Python snippet (`/api/v1` and x402 challenge inspection): [`examples/quickstart.py`](examples/quickstart.py)
 - Read-only JavaScript snippet (`/api/v1` and x402 challenge inspection): [`examples/quickstart.mjs`](examples/quickstart.mjs)
+- Offline funding rate and basis calculator (Python stdlib, no network): [`tools/funding_basis.py`](tools/funding_basis.py)
 
 ## Pricing
 
