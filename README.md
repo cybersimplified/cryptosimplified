@@ -96,3 +96,30 @@ Included routes such as `/api/v1/derivatives`, `/api/v1/institutional/cot`, `/ap
 Cite `getcryptosimplified.com` and the `_provenance.sha256` on every payload. Missing metrics stay `null` or `Unavailable`, never zero.
 
 See [Disclaimer](https://getcryptosimplified.com/disclaimer) and [Terms](https://getcryptosimplified.com/terms) for full terms and the No Investment Advice notice.
+
+## Roadmap
+
+Roadmap items are planned work, not released features, and may change as the core platform evolves.
+
+### Core functionality first (next)
+
+- **Multi-chain meme screener expansion:** broaden coverage across chains and venues with server-side anti-noise and risk-flag filtering, moving the core index onto compliant multi-chain DEX and on-chain data sources.
+- **Global search and UI polish:** fast search across tokens, wallets and projects, plus layout and navigation cleanup.
+- **Continuous creator wallet reputation scoring:** keep reviewing deployer and creator wallet behavior over time, not only at launch.
+- **Browsable `/datasets` hub:** structured, continuously updated datasets for people and agents.
+- **Crypto-only `/news` section** and **digest signup**.
+- **Delta-only, low-token agent and x402 feeds:** return only what changed since the last check, so agents spend fewer tokens.
+
+### Planned after core functionality
+
+- **Companion Telegram war-room bot:** read-only alerts, dossier checks and group lookups. Non-custodial: it never holds funds or keys.
+- **TGE & Distribution Forensics:** a dedicated `/tge` Forensics Board alongside `/memes`, with sortable columns such as Claimable / Liquidity, Claimed %, Moved to CEX %, Cluster Flag, US Access and Contract Audit, clicking through into token dossiers and wallet-cluster views. Planned views:
+  - Airdrop and claim-contract audits.
+  - Wallet-cluster and post-claim flow tracking.
+  - Claimable / Liquidity stress checks.
+  - Comparable past token generation event (TGE) cohorts.
+  - Timestamped geo-restriction and regulatory evidence panels, inspired by cases such as jurisdiction restrictions on airdrop rewards.
+
+Risk flags are probabilistic signals that help reduce exposure to obvious scams. They are not a guarantee that any token is safe.
+
+Educational and informational only; see https://getcryptosimplified.com/disclaimer
