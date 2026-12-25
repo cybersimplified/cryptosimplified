@@ -72,6 +72,7 @@ Discovery and documentation:
 - Read-only Python snippet (`/api/v1` and x402 challenge inspection): [`examples/quickstart.py`](examples/quickstart.py)
 - Read-only JavaScript snippet (`/api/v1` and x402 challenge inspection): [`examples/quickstart.mjs`](examples/quickstart.mjs)
 - Offline funding rate and basis calculator (Python stdlib, no network): [`tools/funding_basis.py`](tools/funding_basis.py)
+- Offline token holder concentration calculator (Top-N share, Gini, HHI, Nakamoto 50; Python stdlib, no network): [`tools/holder_concentration.py`](tools/holder_concentration.py)
 
 ## Pricing
 
