@@ -28,6 +28,9 @@ jobs:
       - name: funding_basis.py self-test
         run: python tools/funding_basis.py selftest
 
+      - name: address_check.py self-test
+        run: python tools/address_check.py selftest
+
       - name: Validate JSON metadata
         run: |
           python - <<'PY'
