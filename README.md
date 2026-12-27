@@ -74,6 +74,7 @@ Discovery and documentation:
 - Offline funding rate and basis calculator (Python stdlib, no network): [`tools/funding_basis.py`](tools/funding_basis.py)
 - Offline token holder concentration calculator (Top-N share, Gini, HHI, Nakamoto 50; Python stdlib, no network): [`tools/holder_concentration.py`](tools/holder_concentration.py)
 - Offline wallet and token address format checker (EVM EIP-55 checksum with built in Keccak-256, Solana base58; Python stdlib, no network): [`tools/address_check.py`](tools/address_check.py)
+- Offline isolated margin liquidation price and max leverage estimator for linear perps (Python stdlib, no network): [`tools/liquidation_price.py`](tools/liquidation_price.py)
 
 ## Pricing
 
