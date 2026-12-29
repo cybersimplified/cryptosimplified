@@ -31,6 +31,9 @@ jobs:
       - name: address_check.py self-test
         run: python tools/address_check.py selftest
 
+      - name: amm_price_impact.py self-test
+        run: python tools/amm_price_impact.py selftest
+
       - name: Validate JSON metadata
         run: |
           python - <<'PY'
