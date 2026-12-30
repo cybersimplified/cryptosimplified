@@ -76,6 +76,7 @@ Discovery and documentation:
 - Offline wallet and token address format checker (EVM EIP-55 checksum with built in Keccak-256, Solana base58; Python stdlib, no network): [`tools/address_check.py`](tools/address_check.py)
 - Offline isolated margin liquidation price and max leverage estimator for linear perps (Python stdlib, no network): [`tools/liquidation_price.py`](tools/liquidation_price.py)
 - Offline constant product AMM swap quote, price impact, trade sizing and impermanent loss calculator (Uniswap v2 style x*y=k; Python stdlib, no network): [`tools/amm_price_impact.py`](tools/amm_price_impact.py)
+- Offline EVM ABI function selector, event topic and calldata decoder with unlimited approval flag (built in Keccak-256; Python stdlib, no network): [`tools/abi_selector.py`](tools/abi_selector.py)
 
 ## Pricing
 

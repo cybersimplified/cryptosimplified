@@ -34,6 +34,9 @@ jobs:
       - name: amm_price_impact.py self-test
         run: python tools/amm_price_impact.py selftest
 
+      - name: abi_selector.py self-test
+        run: python tools/abi_selector.py selftest
+
       - name: Validate JSON metadata
         run: |
           python - <<'PY'
